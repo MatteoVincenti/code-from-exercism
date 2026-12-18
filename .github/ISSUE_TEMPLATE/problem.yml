@@ -1,0 +1,37 @@
+name: Problem
+description: A solution is wrong, or its tests do not run.
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+      description: The folder.
+      placeholder: elixir/lasagna
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What is wrong
+      description: The test command and its output, or the input that gives a wrong result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: This is not a vulnerability. Those are reported in private.
+          required: true
+        - label: The text holds no passwords, tokens or private addresses.
+          required: true

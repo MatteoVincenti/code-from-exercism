@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="56" viewBox="0 0 64 56" role="img">
+  <title>Code from Exercism mark, for light backgrounds</title>
+  <path fill="#08090c" fill-rule="evenodd" d="M52 0L60 0L60 32L52 32ZM36 8L44 8L44 40L36 40ZM20 16L28 16L28 48L20 48ZM4 24L12 24L12 56L4 56Z"/>
+  <path fill="#08090c" fill-rule="evenodd" d="M0 38L64 6L64 18L0 50Z"/>
+</svg>

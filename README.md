@@ -29,3 +29,7 @@ The instructions, the tests and the starting files come from Exercism.
 ## Contributing
 
 [CONTRIBUTING.md](CONTRIBUTING.md) says which changes fit, and [SECURITY.md](SECURITY.md) how to report a vulnerability in private.
+
+## License
+
+My code is under the [MIT license](LICENSE). The instructions, the tests and the starting files belong to Exercism and keep their own license.

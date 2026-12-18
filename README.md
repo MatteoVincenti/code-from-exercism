@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/logo.svg">
+    <img src="art/logo-light.svg" alt="Code from Exercism" width="440">
+  </picture>
+</p>
+
 # Code from Exercism
 
 My exercises from [Exercism](https://exercism.org/), a free platform to practise programming languages. Each folder holds one exercise with its instructions, my code and the tests.

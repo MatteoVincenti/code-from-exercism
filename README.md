@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="art/logo-card.svg" alt="Code from Exercism" width="488">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/logo.svg">
+    <img src="art/logo-light.svg" alt="Code from Exercism" width="440">
+  </picture>
 </p>
 
 # Code from Exercism
